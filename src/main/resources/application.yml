@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: r2s-ojt-capstone
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/ojt_db}
+    username: ${SPRING_DATASOURCE_USERNAME:ojt_app}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+app:
+  security:
+    jwt-secret: ${JWT_SECRET_KEY}
